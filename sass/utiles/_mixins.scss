@@ -1,0 +1,29 @@
+@mixin big-title {
+    font-size: 44px;
+    font-weight: 800;
+    line-height: 54px;
+    text-transform: uppercase;
+}
+
+@mixin modal-title {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 26px;
+    text-transform: uppercase;
+    color: $main-color;
+}
+
+@mixin modal-text {
+    font-size: 15px;
+    line-height: 21px;
+}
+
+@mixin blue-button {
+    padding: 10px 24px;
+    border-radius: 4px;
+    background-color: $button-color;
+    color: $second-title-color;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
